@@ -1,0 +1,59 @@
+@startuml
+title "Банк Стандарт" Container Diagram
+
+top to bottom direction
+
+!includeurl https://raw.githubusercontent.com/RicardoNiepel/C4-PlantUML/master/C4_Component.puml
+
+Person(client, "Клиент", "Клиент банка")
+Person(depositManager, "Менеджер(депозиты)", "Менеджер отдела депозитов")
+Person(creditManager, "Менеджер(кредиты)", "Менеджер отдела кредитов")
+
+Container_Boundary(ABC, "АБС") {
+    Container(ABCClient, "Desktop Client", "Delphi", "Клиентское приложение для операций по депозитам")
+    ContainerDb(ABCClientDb, "Database", "Oracle", "База данных системы АБС")
+    Container(DepositRateService, "Deposit Rate Service", "ASP.NET", "Сервис управления ставками депозитов")
+    Container(DepositRateServiceDb, "Database", "MS SQL", "База данных депозитов")
+    Container(DepositTaskService, "Deposit Task Service", "ASP.NET", "Сервис обработки заявок на депозит")
+}
+
+Container_Boundary(InternetBank, "Интернет-банк") {
+    Container(InternetBankClient, "WEB/Mobile Client", "React", "Клиент для выполнения банковских операций")
+    Container(InternetBankBFF, "BFF", "ASP.NET", "BFF для авторизации, роутинга, лимитирования запросов, балансировки нагрузки")
+    Container(DepositService, "Deposit Service", "ASP.NET", "Сервис операций пользователя с депозитными счетами")
+    Container(DepositServiceCache, "Deposit Rate Cache", "Redis", "Кэш ставок по депозитам")
+    ContainerDb(DepositServiceDb, "Database", "MS SQL", "База данных депозитов")
+    Container(AccountService, "Account Service", "ASP.NET", "Сервис операций пользователей с дебетовыми счетами")
+    ContainerDb(AccountServiceDb, "Database", "MS SQL", "База данных дебетов")
+}
+Container(queue, "Queue", "Kafka", "Брокер сообщений")
+Container(smsGate, "Sms gate", "ASP.NET", "Смс шлюз для отправки сообщений")
+System_Ext(mobileOperator, "Мобильный оператор", "Внешний мобильный оператор")
+
+Rel(depositManager, ABCClient, "Обрабатывает заявки на депозит")
+Rel(creditManager, ABCClient, "Работа с депозитными ставками")
+Rel(ABCClient, DepositRateService, "Управления данными ставок по депозитам")
+Rel(DepositRateService, queue, "Публикует команды на обновление информации по депозитам")
+Rel(DepositRateService, DepositRateServiceDb, "Пишет/Читает данные")
+Rel(ABCClient, ABCClientDb, "Пишет/Читает данные")
+Rel(queue, DepositTaskService, "Читает команды на создание депозита")
+Rel(DepositTaskService, ABCClientDb, "Создает заявки на депозит")
+
+Rel(client, InternetBankClient, "Использует")
+Rel(InternetBankClient, InternetBankBFF, "Отправляет запросы на выполнение банковских операций")
+Rel(InternetBankBFF, AccountService, "Запросы по дебетовым операциям")
+Rel(AccountService, ABCClientDb, "Пишет/читает данные")
+Rel(InternetBankBFF, DepositService, "Запросы по депозитным операциям")
+Rel(DepositService, DepositServiceDb, "Пишет/Читает данные")
+Rel(DepositService, DepositServiceCache, "Пишет/Читает данные")
+Rel(queue, DepositService, "Читает команды на обновление информации по депозитам")
+Rel(AccountService, AccountServiceDb, "Пишет/Читает данные")
+
+Rel(ABCClient, queue, "Публикация команды на уведомление об открытии счета по смс")
+Rel(DepositService, queue, "Публикация команд для отправки смс подтверждения открытия депозита")
+Rel(DepositService, queue, "Публикация команд на открытие депозита")
+
+Rel(queue, smsGate, "Чтение команд на отправку сообщений")
+Rel(smsGate, mobileOperator, "Отправка сообщений")
+
+@enduml

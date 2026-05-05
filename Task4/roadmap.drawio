@@ -1,0 +1,123 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="a3MZoMRQnUovvC1_qO6E">
+    <mxGraphModel dx="2688" dy="1596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-1" parent="1" style="shape=table;childLayout=tableLayout;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="RoadMap" vertex="1">
+          <mxGeometry height="1060" width="2310" x="100" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-2" parent="-X_m2fuLSAlLPsdHBruH-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;strokeColor=inherit;bottom=0;right=0;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="АБС" vertex="1">
+          <mxGeometry height="280" width="2310" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-3" parent="-X_m2fuLSAlLPsdHBruH-2" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;strokeColor=inherit;connectable=0;fillColor=none;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="Q1" vertex="1">
+          <mxGeometry height="280" width="1135" x="40" as="geometry">
+            <mxRectangle height="280" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-23" parent="-X_m2fuLSAlLPsdHBruH-3" style="rounded=1;whiteSpace=wrap;html=1;" value="Создать сервис управления ставками T1" vertex="1">
+          <mxGeometry height="60" width="430" x="10" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-29" parent="-X_m2fuLSAlLPsdHBruH-3" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать процесс работы со ставками T5" vertex="1">
+          <mxGeometry height="60" width="320" x="450" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-27" parent="-X_m2fuLSAlLPsdHBruH-3" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать публикацию ставок в кафка канала T2" vertex="1">
+          <mxGeometry height="60" width="160" x="790" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-28" parent="-X_m2fuLSAlLPsdHBruH-3" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать публикацию ставок на SFTP сервер T3" vertex="1">
+          <mxGeometry height="60" width="155" x="970" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-30" parent="-X_m2fuLSAlLPsdHBruH-3" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать процесс обработки депозитов T6" vertex="1">
+          <mxGeometry height="60" width="600" x="770" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-4" parent="-X_m2fuLSAlLPsdHBruH-2" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;strokeColor=inherit;connectable=0;fillColor=none;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="Q2" vertex="1">
+          <mxGeometry height="280" width="1135" x="1175" as="geometry">
+            <mxRectangle height="280" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-32" parent="-X_m2fuLSAlLPsdHBruH-4" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать сервис создания заявок на депозит T4" vertex="1">
+          <mxGeometry height="60" width="430" x="255" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-6" parent="-X_m2fuLSAlLPsdHBruH-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;strokeColor=inherit;bottom=0;right=0;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="Интернет-банк" vertex="1">
+          <mxGeometry height="190" width="2310" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-7" parent="-X_m2fuLSAlLPsdHBruH-6" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="190" width="1135" x="40" as="geometry">
+            <mxRectangle height="190" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-33" parent="-X_m2fuLSAlLPsdHBruH-7" style="rounded=1;whiteSpace=wrap;html=1;" value="Создать BFF сервис(авторизация, роутинг) T7" vertex="1">
+          <mxGeometry height="60" width="280" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-34" parent="-X_m2fuLSAlLPsdHBruH-7" style="rounded=1;whiteSpace=wrap;html=1;" value="Создать сервис депозитов T8" vertex="1">
+          <mxGeometry height="60" width="540" x="290" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-35" parent="-X_m2fuLSAlLPsdHBruH-7" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать получение ставок по депозитам T9" vertex="1">
+          <mxGeometry height="60" width="190" x="960" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-8" parent="-X_m2fuLSAlLPsdHBruH-6" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="190" width="1135" x="1175" as="geometry">
+            <mxRectangle height="190" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-36" parent="-X_m2fuLSAlLPsdHBruH-8" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать создание заявок на депозит T10" vertex="1">
+          <mxGeometry height="60" width="415" x="705" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-10" parent="-X_m2fuLSAlLPsdHBruH-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;strokeColor=inherit;bottom=0;right=0;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="Сайт" vertex="1">
+          <mxGeometry height="210" width="2310" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-11" parent="-X_m2fuLSAlLPsdHBruH-10" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="210" width="1135" x="40" as="geometry">
+            <mxRectangle height="210" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-12" parent="-X_m2fuLSAlLPsdHBruH-10" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="210" width="1135" x="1175" as="geometry">
+            <mxRectangle height="210" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-42" parent="-X_m2fuLSAlLPsdHBruH-12" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать создание заявки на открытие депозита в КЦ T12" vertex="1">
+          <mxGeometry height="60" width="135" x="990" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-37" parent="-X_m2fuLSAlLPsdHBruH-12" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать получение ставок по депозитам T11" vertex="1">
+          <mxGeometry height="60" width="120" x="15" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-17" parent="-X_m2fuLSAlLPsdHBruH-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;strokeColor=inherit;bottom=0;right=0;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="Система кол-центра" vertex="1">
+          <mxGeometry height="170" width="2310" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-18" parent="-X_m2fuLSAlLPsdHBruH-17" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" vertex="1">
+          <mxGeometry height="170" width="1135" x="40" as="geometry">
+            <mxRectangle height="170" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-19" parent="-X_m2fuLSAlLPsdHBruH-17" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" vertex="1">
+          <mxGeometry height="170" width="1135" x="1175" as="geometry">
+            <mxRectangle height="170" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-39" parent="-X_m2fuLSAlLPsdHBruH-19" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать создание заявок на открытие депозита в АБС T13" vertex="1">
+          <mxGeometry height="60" width="275" x="695" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-41" parent="-X_m2fuLSAlLPsdHBruH-19" style="rounded=1;whiteSpace=wrap;html=1;" value="Реализовать получение данных ставок депозитов T14" vertex="1">
+          <mxGeometry height="60" width="300" x="5" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-20" parent="-X_m2fuLSAlLPsdHBruH-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;strokeColor=inherit;bottom=0;right=0;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" value="Инфраструктруа" vertex="1">
+          <mxGeometry height="170" width="2310" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-21" parent="-X_m2fuLSAlLPsdHBruH-20" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" vertex="1">
+          <mxGeometry height="170" width="1135" x="40" as="geometry">
+            <mxRectangle height="170" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-25" parent="-X_m2fuLSAlLPsdHBruH-21" style="rounded=1;whiteSpace=wrap;html=1;" value="Создать кафка-кластер T15" vertex="1">
+          <mxGeometry height="60" width="80" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-X_m2fuLSAlLPsdHBruH-22" parent="-X_m2fuLSAlLPsdHBruH-20" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;" vertex="1">
+          <mxGeometry height="170" width="1135" x="1175" as="geometry">
+            <mxRectangle height="170" width="1135" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

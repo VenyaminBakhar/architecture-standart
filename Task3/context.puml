@@ -1,0 +1,31 @@
+@startuml
+title "Банк Стандарт" Context Diagram
+
+top to bottom direction
+
+!includeurl https://raw.githubusercontent.com/RicardoNiepel/C4-PlantUML/master/C4_Component.puml
+
+Person(user, "Клиент", "Клиент банка")
+Person(depositManager, "Менеджер(депозиты)", "Менеджер отдела депозитов")
+Person(creditManager, "Менеджер(кредиты)", "Менеджер отдела кредитов")
+Person(callCenterManager, "Сотрудник кол-центра", "Сотрудник кол-центра")
+
+System(ABC, "АБС", "Автоматизированная банковская система")
+System(site, "Сайт", "Сайт банка")
+System(internetBank, "Интернет-банк", интернет банк)
+System(callCenter, "Кол-центр", "Система кол-центра")
+System_Ext(mobileOperator, "Мобильный оператор", "Внешний мобильный оператор")
+
+Rel(user, site, "Выполняет операции с депозитами(получение ставок, создание заявок)")
+Rel(site, ABC, "Получение депозитных ставок")
+Rel(ABC, mobileOperator, "Уведомление об открытии депозита")
+Rel(site, callCenter, "Подача заявки на депозит")
+Rel(user, internetBank, "Выполняет операции с депозитами(получение ставок, создание заявок)")
+Rel(internetBank, ABC, "Получение ставок/Создание заявки на депозит")
+Rel(internetBank, mobileOperator, "Отправка смс подтверждения для открытия депозита")
+Rel(depositManager, ABC, "Обработка заявок на депозит")
+Rel(creditManager, ABC, "Анализ и расчет кредитного риска")
+Rel(callCenterManager, callCenter, "Обрабатывает заявки на депозит")
+Rel(callCenterManager, user, "Звонит для обсуждения условий депозита")
+Rel(callCenter, ABC, "Создание заявки на депозит")
+@enduml
